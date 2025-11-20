@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Visibility Fast-Fix | Get Found Online in 1 Hour</title>
+    <style>
+        :root {
+            --primary: #e63946;
+            --primary-dark: #c1121f;
+            --secondary: #f1faee;
+            --accent: #a8dadc;
+            --dark: #1d3557;
+            --light: #f8f9fa;
+            --text: #333;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--dark);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+        
+        .logo span {
+            color: var(--primary);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(29, 53, 87, 0.85), rgba(29, 53, 87, 0.9)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Sections */
+        section {
+            padding: 4rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--dark);
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .section-title p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        /* Who It's For Section */
+        .client-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .client-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .client-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .client-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .client-card h3 {
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        /* Pain Points Section */
+        .pain-points {
+            background-color: var(--secondary);
+        }
+        
+        .pain-points-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .pain-point {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .pain-point i {
+            color: var(--primary);
+            margin-right: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        /* Transformation Section */
+        .transformation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .transformation-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .transformation-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .transformation-card h3 {
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+        
+        /* Deliverables Section */
+        .deliverables {
+            background-color: var(--secondary);
+        }
+        
+        .deliverables-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+        
+        .tab-btn {
+            background-color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            margin: 0.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .tab-btn.active {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .deliverable-item {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow);
+        }
+        
+        /* Pricing Section */
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .pricing-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+            position: relative;
+        }
+        
+        .pricing-card.popular {
+            border: 2px solid var(--primary);
+            transform: scale(1.05);
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--primary);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        
+        .pricing-card h3 {
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin: 1.5rem 0;
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+        
+        .pricing-features li {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .pricing-features li:before {
+            content: "✓";
+            color: var(--primary);
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        /* Workflow Section */
+        .workflow {
+            background-color: var(--secondary);
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: var(--accent);
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            display: flex;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+        
+        .timeline-content {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            width: 45%;
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 5%;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: 5%;
+        }
+        
+        .timeline-marker {
+            position: absolute;
+            left: 50%;
+            top: 20px;
+            width: 20px;
+            height: 20px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(rgba(29, 53, 87, 0.9), rgba(29, 53, 87, 0.9)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1447&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 5rem 0;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-section p {
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            font-size: 1.2rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-column h3 {
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-column ul li a {
+            color: var(--secondary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--accent);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+                flex-direction: column;
+            }
+            
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .timeline:before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                flex-direction: row !important;
+            }
+            
+            .timeline-content {
+                width: calc(100% - 80px);
+                margin-left: 80px !important;
+            }
+            
+            .timeline-marker {
+                left: 30px;
+            }
+            
+            .pricing-card.popular {
+                transform: scale(1);
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Restaurant <span>Visibility</span> Fast-Fix</div>
+            <nav>
+                <ul>
+                    <li><a href="#who-its-for">Who It's For</a></li>
+                    <li><a href="#transformation">Results</a></li>
+                    <li><a href="#deliverables">What You Get</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#workflow">How It Works</a></li>
+                    <li><a href="#cta" class="cta-button">Get Started</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Get Your Restaurant Found Online in Just 1 Hour</h1>
+            <p>Stop losing customers because they can't find you online. We'll set up your Google Maps listing, online menu, and simple website in just 60 minutes.</p>
+            <a href="#cta" class="cta-button">Get Your Visibility Fast-Fix</a>
+        </div>
+    </section>
+
+    <!-- Who It's For Section -->
+    <section id="who-its-for">
+        <div class="container">
+            <div class="section-title">
+                <h2>Who This Service Is For</h2>
+                <p>If you own one of these types of food businesses and struggle with online visibility, we can help</p>
+            </div>
+            <div class="client-types">
+                <div class="client-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Restaurants</h3>
+                    <p>From fine dining to casual eateries</p>
+                </div>
+                <div class="client-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Food Trucks</h3>
+                    <p>Mobile businesses need online presence too</p>
+                </div>
+                <div class="client-card">
+                    <i class="fas fa-coffee"></i>
+                    <h3>Cafes</h3>
+                    <p>Get more customers through your doors</p>
+                </div>
+                <div class="client-card">
+                    <i class="fas fa-bread-slice"></i>
+                    <h3>Bakeries</h3>
+                    <p>Showcase your delicious creations</p>
+                </div>
+                <div class="client-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Mom & Pop Shops</h3>
+                    <p>Family-owned businesses deserve to be found</p>
+                </div>
+                <div class="client-card">
+                    <i class="fas fa-store"></i>
+                    <h3>Diners</h3>
+                    <p>Classic eateries with modern online presence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Points Section -->
+    <section class="pain-points">
+        <div class="container">
+            <div class="section-title">
+                <h2>Common Problems We Solve</h2>
+                <p>These are the issues that prevent customers from finding and choosing your restaurant</p>
+            </div>
+            <div class="pain-points-list">
+                <div class="pain-point">
+                    <i class="fas fa-times-circle"></i>
+                    <div>
+                        <h3>No Website</h3>
+                        <p>Customers can't look up your menu or hours online</p>
+                    </div>
+                </div>
+                <div class="pain-point">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Incomplete Google Maps Listing</h3>
+                        <p>Missing hours, photos, or menu information</p>
+                    </div>
+                </div>
+                <div class="pain-point">
+                    <i class="fas fa-list-alt"></i>
+                    <div>
+                        <h3>No Digital Menu</h3>
+                        <p>Customers can't see what you offer before visiting</p>
+                    </div>
+                </div>
+                <div class="pain-point">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h3>Inconsistent Hours Online</h3>
+                        <p>Customers show up when you're closed</p>
+                    </div>
+                </div>
+                <div class="pain-point">
+                    <i class="fas fa-walking"></i>
+                    <div>
+                        <h3>Low Foot Traffic</h3>
+                        <p>Not enough customers finding your location</p>
+                    </div>
+                </div>
+                <div class="pain-point">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Hard to Contact</h3>
+                        <p>Customers can't easily call or find your address</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Section -->
+    <section id="transformation">
+        <div class="container">
+            <div class="section-title">
+                <h2>The Transformation</h2>
+                <p>What happens after your 1-hour Restaurant Visibility Fast-Fix</p>
+            </div>
+            <div class="transformation-grid">
+                <div class="transformation-card">
+                    <i class="fas fa-bullseye" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Core Result</h3>
+                    <p>Your restaurant becomes discoverable online in just one hour</p>
+                </div>
+                <div class="transformation-card">
+                    <i class="fas fa-users" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>More Foot Traffic</h3>
+                    <p>Customers can easily find and visit your location</p>
+                </div>
+                <div class="transformation-card">
+                    <i class="fas fa-search" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Google Maps Visibility</h3>
+                    <p>Appear in local searches when people look for places to eat</p>
+                </div>
+                <div class="transformation-card">
+                    <i class="fas fa-laptop" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Professional Online Appearance</h3>
+                    <p>Look established and trustworthy to potential customers</p>
+                </div>
+                <div class="transformation-card">
+                    <i class="fas fa-list" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Easy Menu Access</h3>
+                    <p>Customers can view your menu before deciding to visit</p>
+                </div>
+                <div class="transformation-card">
+                    <i class="fas fa-smile" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Fewer Lost Customers</h3>
+                    <p>Stop losing business to competitors with better online presence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables Section -->
+    <section id="deliverables" class="deliverables">
+        <div class="container">
+            <div class="section-title">
+                <h2>What You'll Get</h2>
+                <p>Complete online presence setup in just 60 minutes</p>
+            </div>
+            
+            <div class="deliverables-tabs">
+                <button class="tab-btn active" data-tab="google-maps">Google Maps</button>
+                <button class="tab-btn" data-tab="online-menu">Online Menu</button>
+                <button class="tab-btn" data-tab="website">Website</button>
+                <button class="tab-btn" data-tab="qr-codes">QR Codes</button>
+                <button class="tab-btn" data-tab="traffic">Traffic Boost</button>
+            </div>
+            
+            <div class="tab-content active" id="google-maps-content">
+                <div class="deliverable-item">
+                    <h3><i class="fas fa-map-marked-alt"></i> Google Maps Listing</h3>
+                    <p>We'll create or claim your Google Business Profile and optimize it with:</p>
+                    <ul>
+                        <li>Accurate business hours</li>
+                        <li>Professional description</li>
+                        <li>High-quality photos</li>
+                        <li>Call button functionality</li>
+                        <li>Menu link integration</li>
+                        <li>Delivery platform links</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="online-menu-content">
+                <div class="deliverable-item">
+                    <h3><i class="fas fa-utensils"></i> Digital Menu</h3>
+                    <p>We'll digitize your menu from a photo and create a mobile-friendly online menu with:</p>
+                    <ul>
+                        <li>Organized categories (appetizers, mains, desserts, etc.)</li>
+                        <li>Mobile-optimized design</li>
+                        <li>Easy navigation</li>
+                        <li>Hosting on reliable platforms</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="website-content">
+                <div class="deliverable-item">
+                    <h3><i class="fas fa-globe"></i> One-Page Website</h3>
+                    <p>A simple but effective website that includes:</p>
+                    <ul>
+                        <li>Your complete menu</li>
+                        <li>Business hours</li>
+                        <li>Location and address</li>
+                        <li>Embedded Google Map</li>
+                        <li>Call-to-action buttons</li>
+                        <li>Ordering links</li>
+                        <li>Your restaurant's story</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="qr-codes-content">
+                <div class="deliverable-item">
+                    <h3><i class="fas fa-qrcode"></i> QR Codes</h3>
+                    <p>Printable QR codes that customers can scan for:</p>
+                    <ul>
+                        <li>Direct access to your menu</li>
+                        <li>Quick website visit</li>
+                        <li>Viewing your hours</li>
+                    </ul>
+                    <p>Delivered in PNG and PDF formats ready for printing.</p>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="traffic-content">
+                <div class="deliverable-item">
+                    <h3><i class="fas fa-chart-line"></i> Traffic Boost Ideas</h3>
+                    <p>We'll provide you with actionable ideas to increase visibility:</p>
+                    <ul>
+                        <li>5 photo ideas to showcase your food and ambiance</li>
+                        <li>3 Instagram post concepts to engage customers</li>
+                        <li>1 promotional idea to attract new customers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Simple, Transparent Pricing</h2>
+                <p>Choose the package that fits your needs and budget</p>
+            </div>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price">$175-250</div>
+                    <ul class="pricing-features">
+                        <li>Google Maps setup</li>
+                        <li>Basic online menu</li>
+                        <li>Simple landing page</li>
+                        <li>1 round of revisions</li>
+                    </ul>
+                    <a href="#cta" class="cta-button">Get Started</a>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <h3>Standard</h3>
+                    <div class="price">$300-600</div>
+                    <ul class="pricing-features">
+                        <li>Complete Google Maps optimization</li>
+                        <li>Enhanced online menu</li>
+                        <li>Better designed website</li>
+                        <li>QR codes for menu and website</li>
+                        <li>2 rounds of revisions</li>
+                    </ul>
+                    <a href="#cta" class="cta-button">Choose Standard</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Premium</h3>
+                    <div class="price">$800-1500</div>
+                    <ul class="pricing-features">
+                        <li>Full system setup</li>
+                        <li>All standard features</li>
+                        <li>Monthly support options</li>
+                        <li>Advanced analytics</li>
+                        <li>Unlimited revisions</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a href="#cta" class="cta-button">Go Premium</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow" class="workflow">
+        <div class="container">
+            <div class="section-title">
+                <h2>How It Works in Just 60 Minutes</h2>
+                <p>Our streamlined process gets your restaurant online fast</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Step 1: Intake (5 mins)</h3>
+                        <p>We collect your menu, hours, address, phone number, delivery platforms, and restaurant story.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Step 2: Google Maps Setup (15 mins)</h3>
+                        <p>We search for or create your listing, claim it, add hours, phone, categories, photos, description, and enable messaging.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Step 3: Online Menu & Website (20 mins)</h3>
+                        <p>We digitize your menu, create categories, set up a simple site with hours, address, embedded map, call button, and order links.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Step 4: QR Codes (10 mins)</h3>
+                        <p>We create QR codes for your menu, website, and hours, then export them as printable PNG/PDF files.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Step 5: Quick Wins (10 mins)</h3>
+                        <p>We provide 5 photo ideas, 3 Instagram post concepts, and 1 promotional idea to boost your traffic.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <h2>Ready to Get Found Online?</h2>
+            <p>Stop losing customers because they can't find you. Let's get your restaurant visible in just one hour.</p>
+            <a href="#contact" class="cta-button">Book Your Fast-Fix Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Restaurant Visibility Fast-Fix</h3>
+                    <p>Helping restaurants get found online in just 60 minutes.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#who-its-for">Who It's For</a></li>
+                        <li><a href="#transformation">Results</a></li>
+                        <li><a href="#deliverables">What You Get</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#workflow">How It Works</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> hello@restaurantvisibility.com</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Restaurant Visibility Fast-Fix. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tab functionality for deliverables section
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons and contents
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    tabContents.forEach(c => c.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = btn.getAttribute('data-tab');
+                    document.getElementById(`${tabId}-content`).classList.add('active');
+                });
+            });
+            
+            // Mobile menu toggle
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const nav = document.querySelector('nav');
+            
+            mobileMenuBtn.addEventListener('click', () => {
+                nav.style.display = nav.style.display === 'block' ? 'none' : 'block';
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Close mobile menu if open
+                        if (window.innerWidth <= 768) {
+                            nav.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
